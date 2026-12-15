@@ -1,0 +1,238 @@
+{
+  "title": "🍸 Malibu Lounge Bar",
+  "subtitle": "🕕 Графік роботи:\nПн, Чт: 18:00–05:00\nПт, Сб: 18:00–07:00\nНд: 18:00–06:00\nВт, Ср: зачинено",
+  "currency": "грн",
+  "categories": [
+    {
+      "id": "bar",
+      "title": "🍸 Бар",
+      "categories": [
+        {
+          "id": "classic-cocktails",
+          "title": "🍹 Класичні коктейлі",
+          "items": [
+            {
+              "id": "negroni",
+              "name": "Negroni",
+              "price": ""
+            },
+            {
+              "id": "aperol-spritz",
+              "name": "Aperol Spritz",
+              "price": ""
+            },
+            {
+              "id": "margarita",
+              "name": "Margarita",
+              "price": ""
+            },
+            {
+              "id": "whiskey-sour",
+              "name": "Whiskey Sour",
+              "price": ""
+            },
+            {
+              "id": "pina-colada",
+              "name": "Pina Colada",
+              "price": ""
+            },
+            {
+              "id": "blue-lagoon",
+              "name": "Blue Lagoon",
+              "price": ""
+            },
+            {
+              "id": "sex-on-the-beach",
+              "name": "Sex on the Beach",
+              "price": ""
+            },
+            {
+              "id": "cuba-libre",
+              "name": "Cuba Libre",
+              "price": ""
+            },
+            {
+              "id": "whiskey-cola",
+              "name": "Whiskey Cola",
+              "price": ""
+            },
+            {
+              "id": "rum-cola",
+              "name": "Rum Cola",
+              "price": ""
+            },
+            {
+              "id": "gin-tonic",
+              "name": "Gin Tonic",
+              "price": ""
+            },
+            {
+              "id": "vodka-tonic",
+              "name": "Vodka Tonic",
+              "price": ""
+            },
+            {
+              "id": "tequila-sunrise",
+              "name": "Tequila Sunrise",
+              "price": ""
+            },
+            {
+              "id": "long-island",
+              "name": "Long Island Iced Tea",
+              "price": ""
+            },
+            {
+              "id": "pornstar-martini",
+              "name": "Pornstar Martini",
+              "price": ""
+            }
+          ]
+        },
+        {
+          "id": "signature-cocktails",
+          "title": "✨ Фірмові коктейлі",
+          "items": [
+            {
+              "id": "malibu-paradise",
+              "name": "Malibu Paradise",
+              "price": ""
+            },
+            {
+              "id": "pink-fantazy",
+              "name": "Pink Fantazy",
+              "price": ""
+            },
+            {
+              "id": "blue-ocean",
+              "name": "Blue Ocean",
+              "price": ""
+            },
+            {
+              "id": "passion-kiss",
+              "name": "Passion Kiss",
+              "price": ""
+            },
+            {
+              "id": "golden-hour",
+              "name": "Golden Hour",
+              "price": ""
+            },
+            {
+              "id": "purple-dream",
+              "name": "Purple Dream",
+              "price": ""
+            },
+            {
+              "id": "red-velvet",
+              "name": "Red Velvet",
+              "price": ""
+            },
+            {
+              "id": "dubai-royal-gold",
+              "name": "Dubai Royal Gold",
+              "price": ""
+            },
+            {
+              "id": "tropical-fire",
+              "name": "Tropical Fire",
+              "price": ""
+            },
+            {
+              "id": "green-temptation",
+              "name": "Green Temptation",
+              "price": ""
+            }
+          ]
+        },
+        {
+          "id": "shots",
+          "title": "🥃 Шоти",
+          "items": [
+            {
+              "id": "b-52",
+              "name": "B-52",
+              "price": ""
+            },
+            {
+              "id": "mexican",
+              "name": "Mexican",
+              "price": ""
+            },
+            {
+              "id": "tequila-bomb",
+              "name": "Tequila Bomb",
+              "price": ""
+            },
+            {
+              "id": "jager-bomb",
+              "name": "Jager Bomb",
+              "price": ""
+            },
+            {
+              "id": "slippery-nipple",
+              "name": "Slippery Nipple",
+              "price": ""
+            },
+            {
+              "id": "luntik",
+              "name": "Лунтік",
+              "price": ""
+            },
+            {
+              "id": "isus-khrystos",
+              "name": "Ісус Христос",
+              "price": ""
+            },
+            {
+              "id": "v-rohy",
+              "name": "В роги",
+              "price": ""
+            },
+            {
+              "id": "chef-shot",
+              "name": "Шот від шефа",
+              "price": ""
+            },
+            {
+              "id": "mavpa",
+              "name": "Мавпа",
+              "price": ""
+            },
+            {
+              "id": "sambuca",
+              "name": "Самбука",
+              "price": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "title": "🍽 Кухня",
+      "text": "Меню оновлюється, позиції скоро з'являться 🙂",
+      "items": []
+    },
+    {
+      "id": "hookah",
+      "title": "💨 Кальяни",
+      "text": "Меню оновлюється, позиції скоро з'являться 🙂",
+      "items": []
+    },
+    {
+      "id": "music",
+      "title": "🎵 Замовлення музики",
+      "text": "Як замовити трек: …"
+    },
+    {
+      "id": "rules",
+      "title": "📜 Правила",
+      "text": "1. …\n2. …\n3. …"
+    },
+    {
+      "id": "contacts",
+      "title": "📞 Контакти",
+      "text": "📍 Адреса: …\n📞 Телефон: …\n📸 Instagram: …"
+    }
+  ]
+}

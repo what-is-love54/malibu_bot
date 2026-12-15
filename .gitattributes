@@ -1,0 +1,6 @@
+# Keep LF line endings on Windows too, so Prettier does not flag every file
+* text=auto eol=lf
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
