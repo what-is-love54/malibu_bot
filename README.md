@@ -1,84 +1,90 @@
-# Telegram-бот меню
+<p align="center">
+  <img src="assets/logo.jpeg" alt="Malibu Lounge Bar logo" width="200">
+</p>
 
-Показує меню з категоріями та картками позицій на inline-кнопках. Меню лежить у `menu.json` і перечитується автоматично після зміни — перезапуск не потрібен.
+# Telegram menu bot
 
-## Структура
+Shows a venue's menu with categories and item cards on inline buttons. The menu lives in `menu.json` and is re-read automatically whenever it changes — no restart needed.
+
+All user-facing text is in Ukrainian and lives in `src/texts.ts`, so it can be reworded or translated without touching the logic.
+
+## Structure
 
 ```
-scripts/up.mjs            npm run up: перевірки, токен, збірка, запуск у pm2
-ecosystem.config.cjs      конфіг pm2
+scripts/up.mjs            npm run up: checks, token, build, start under pm2
+ecosystem.config.cjs      pm2 config
 src/
-├── index.ts              точка входу: створення бота, запуск
-├── config.ts             змінні середовища (.env)
-├── texts.ts              усі тексти, які бачить користувач
-├── callback-data.ts      формат callback_data для кнопок
-├── render.ts             показ екрана: редагування або нове повідомлення
-├── logo.ts               аватарка бота з assets/logo.jpeg
+├── index.ts              entry point: creates and starts the bot
+├── config.ts             environment variables (.env)
+├── texts.ts              all user-facing strings
+├── callback-data.ts      callback_data format for buttons
+├── render.ts             shows a screen: edits the message or sends a new one
+├── logo.ts               bot profile photo from assets/logo.jpeg
 ├── menu/
-│   ├── types.ts          типи Menu / Category / MenuItem
-│   ├── validate.ts       перевірка menu.json
-│   ├── store.ts          читання і кеш menu.json
-│   └── queries.ts        пошук категорій/позицій, форматування ціни
-├── views/                екрани: головне меню, категорія, картка позиції
-├── handlers/             команди, навігація кнопками, fallback, помилки
-└── utils/                escapeHtml/ліміти тексту, фото з диска/URL/file_id
-assets/logo.jpeg         логотип (аватарка бота)
-test/                     тести (node:test): npm test
+│   ├── types.ts          Menu / Category / MenuItem types
+│   ├── validate.ts       menu.json validation
+│   ├── store.ts          reading and caching menu.json
+│   └── queries.ts        finding categories/items, price formatting
+├── views/                screens: main menu, category, item card
+├── handlers/             commands, button navigation, fallback, errors
+└── utils/                escapeHtml/text limits, photos from disk/URL/file_id
+assets/logo.jpeg          logo (bot profile photo)
+test/                     tests (node:test): npm test
 ```
 
-## Запуск однією командою
+## One-command start
 
 ```bash
 npm run up
 ```
 
-Скрипт сам:
+The script:
 
-1. перевірить версію Node.js (потрібна 18+);
-2. створить `.env`, попросить токен від @BotFather і перевірить його через Telegram;
-3. встановить залежності і збере проєкт;
-4. запустить бота у фоні через pm2 (або перезапустить, якщо він уже працює).
+1. checks the Node.js version (18+ required);
+2. creates `.env`, asks for the token from @BotFather and verifies it with Telegram;
+3. installs dependencies and builds the project;
+4. starts the bot in the background under pm2 (or restarts it if it is already running).
 
-Той самий `npm run up` використовується після зміни коду. Після правок `menu.json` нічого запускати не треба.
+Run the same `npm run up` after changing the code. Edits to `menu.json` need nothing at all.
 
-| Команда             | Що робить                                      |
-| ------------------- | ---------------------------------------------- |
-| `npm run up`        | встановити, зібрати, запустити / перезапустити |
-| `npm run logs`      | логи бота                                      |
-| `npm run status`    | статус процесу                                 |
-| `npm run down`      | зупинити бота                                  |
-| `npm run dev`       | режим розробки з автоперезапуском (без pm2)    |
-| `npm test`          | запустити тести                                |
-| `npm run typecheck` | перевірити типи (код і тести)                  |
-| `npm run format`    | відформатувати код (Prettier)                  |
+| Command             | What it does                                |
+| ------------------- | ------------------------------------------- |
+| `npm run up`        | install, build, start / restart             |
+| `npm run logs`      | bot logs                                    |
+| `npm run status`    | process status                              |
+| `npm run down`      | stop the bot                                |
+| `npm run dev`       | development mode with auto-restart (no pm2) |
+| `npm test`          | run the tests                               |
+| `npm run typecheck` | type-check the code and the tests           |
+| `npm run format`    | format the code (Prettier)                  |
 
-### Автозапуск після перезавантаження
+### Autostart after reboot
 
-- **macOS / Linux:** один раз виконайте `npx pm2 startup` і запустіть команду `sudo ...`, яку вона виведе. Якщо Node встановлено через nvm, після зміни версії Node повторіть `npx pm2 unstartup` → `npx pm2 startup`.
-- **Windows:** `pm2 startup` не працює. Додайте в Планувальник завдань (Task Scheduler) задачу «При вході в систему», яка в папці проєкту виконує `npx pm2 resurrect`. Також вимкніть сон від мережі: Параметри → Система → Живлення.
+- **macOS / Linux:** run `npx pm2 startup` once and execute the `sudo ...` command it prints. If Node is installed via nvm, repeat `npx pm2 unstartup` → `npx pm2 startup` after switching Node versions.
+- **Windows:** `pm2 startup` does not work. Add a Task Scheduler task "At log on" that runs `npx pm2 resurrect` in the project folder. Also disable sleep: Settings → System → Power.
 
-## Логотип бота
+## Bot logo
 
-`assets/logo.jpeg` ставиться аватаркою бота під час запуску (`npm run up`). Формат: JPEG, бажано квадратний. Щоб змінити логотип, замініть файл і виконайте `npm run up`. Telegram додає кожне завантажене фото в профіль бота, тому бот завантажує логотип лише тоді, коли файл змінився. Що вже завантажено, записано в `.logo-uploaded`; якщо видалити цей файл, логотип завантажиться знову.
+`assets/logo.jpeg` is set as the bot's profile photo on startup (`npm run up`). Format: JPEG, preferably square. To change the logo, replace the file and run `npm run up`. Telegram adds every uploaded photo to the bot's profile, so the bot uploads the logo only when the file has changed. What was uploaded last is recorded in `.logo-uploaded`; delete that file to force a re-upload.
 
-## Формат menu.json
+## menu.json format
 
 ```json
 {
-  "title": "Назва закладу",
-  "subtitle": "Години роботи (необов'язково)",
-  "currency": "грн",
+  "title": "Venue name",
+  "subtitle": "Opening hours (optional)",
+  "currency": "UAH",
   "categories": [
     {
       "id": "coffee",
-      "title": "☕ Кава",
+      "title": "☕ Coffee",
       "items": [
         {
           "id": "latte",
-          "name": "Лате",
-          "description": "необов'язково",
+          "name": "Latte",
+          "description": "optional",
           "price": 70,
-          "weight": "350 мл",
+          "weight": "350 ml",
           "photo": "latte.jpg",
           "available": true
         }
@@ -86,27 +92,28 @@ npm run up
     },
     {
       "id": "contacts",
-      "title": "📞 Контакти",
-      "text": "📍 Адреса: ...\n📞 Телефон: ..."
+      "title": "📞 Contacts",
+      "text": "📍 Address: ...\n📞 Phone: ..."
     }
   ]
 }
 ```
 
-- `text` — довільний текст категорії, показується над позиціями. Категорія лише з `text` (без `items`) — це інформаційна сторінка: контакти, правила тощо. Новий рядок у тексті — `\n`.
-- `categories` всередині категорії — вкладені розділи (наприклад, Бар → Класичні коктейлі / Шоти). Описуються так само, як звичайні категорії. `id` розділів мають бути унікальними в усьому меню, а не лише в межах батьківської категорії.
-- Категорія без `text`, без доступних позицій і без непорожніх розділів не показується.
-- `id` — латиниця, цифри, `_` або `-`, до 24 символів. `id` позицій унікальні в межах категорії.
-- Кожна позиція — кнопка з назвою і ціною; натискання відкриває картку з описом, вагою і фото (що з цього заповнено).
-- `photo` — URL, Telegram `file_id` або ім'я файлу з папки `photos/`.
-- `available: false` — сховати позицію (наприклад, закінчилась). Саме `false`, без лапок: рядок `"false"` вважається помилкою.
-- `price` — невід'ємне число, необов'язкове: позиція без ціни (або з `"price": ""` як заглушкою) показується лише назвою; `description`, `weight`, `photo`, `subtitle` — рядки.
-- Фото з `photos/` завантажується в Telegram один раз, далі бот використовує збережений `file_id`. Якщо замінити файл, він завантажиться знову.
-- Якщо фото не вдалося відправити (описка в імені, битий `file_id`), картка показується без фото, а помилка пишеться в лог.
-- Довгий опис у картці з фото скорочується до ліміту підпису Telegram (1024 символи).
-- Якщо JSON зламано або файл на мить зник під час збереження, бот лишає попередню версію і один раз пише помилку в лог.
+- `text` — free text of a category, shown under its title. A category with only `text` (no `items`) is an info page: contacts, house rules and so on. Use `\n` for a line break.
+- `categories` inside a category — nested sections (e.g. Bar → Classic cocktails / Shots). They are described exactly like regular categories. Section `id`s must be unique across the whole menu, not just within the parent category.
+- A category with no `text`, no available items and no non-empty sections is hidden.
+- `id` — Latin letters, digits, `_` or `-`, up to 24 characters. Item `id`s must be unique within their category.
+- Every item is a button with its name and price; tapping it opens a card with whatever is filled in of description, weight and photo.
+- `price` — a non-negative number, optional: an item without a price (or with `"price": ""` as a placeholder) is shown by name only.
+- `description`, `weight`, `photo`, `subtitle` — strings.
+- `photo` — a URL, a Telegram `file_id`, or a file name from the `photos/` folder.
+- `available: false` — hides the item (e.g. sold out). It must be the boolean `false`, without quotes: the string `"false"` is rejected.
+- A photo from `photos/` is uploaded to Telegram once; after that the bot reuses the saved `file_id`. Replace the file and it is uploaded again.
+- If a photo cannot be sent (a typo in the file name, a broken `file_id`), the card is shown without it and the error goes to the log.
+- A long description on a card with a photo is shortened to Telegram's caption limit (1024 characters).
+- If the JSON is broken, or the file briefly disappears while being saved, the bot keeps serving the previous version and logs the error once.
 
-## Команди бота
+## Bot commands
 
-- `/start` — привітання + постійна кнопка «📋 Меню»
-- `/menu` — меню
+- `/start` — greeting + a persistent "📋 Меню" button
+- `/menu` — the menu
