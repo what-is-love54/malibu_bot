@@ -244,6 +244,266 @@
               "price": 670
             }
           ]
+        },
+        {
+          "id": "spirits",
+          "title": "🍾 Алкоголь",
+          "items": [
+            {
+              "id": "nemiroff",
+              "name": "Горілка Nemiroff",
+              "price": 120,
+              "weight": "50 мл"
+            },
+            {
+              "id": "finlandia",
+              "name": "Горілка Finlandia",
+              "price": 130,
+              "weight": "50 мл"
+            },
+            {
+              "id": "jarana",
+              "name": "Текіла Jarana",
+              "price": 180,
+              "weight": "50 мл"
+            },
+            {
+              "id": "sierra",
+              "name": "Текіла Sierra",
+              "price": 170,
+              "weight": "50 мл"
+            },
+            {
+              "id": "jagermeister",
+              "name": "Jägermeister",
+              "price": 170,
+              "weight": "50 мл"
+            },
+            {
+              "id": "becherovka",
+              "name": "Becherovka",
+              "price": 110
+            },
+            {
+              "id": "absinthe",
+              "name": "Абсент",
+              "price": 150
+            },
+            {
+              "id": "bells",
+              "name": "Віскі Bell's",
+              "price": 130
+            },
+            {
+              "id": "jameson",
+              "name": "Віскі Jameson",
+              "price": 160
+            },
+            {
+              "id": "red-label",
+              "name": "Віскі Red Label",
+              "price": 125
+            },
+            {
+              "id": "chivas",
+              "name": "Віскі Chivas",
+              "price": 210
+            },
+            {
+              "id": "jim-beam",
+              "name": "Віскі Jim Beam",
+              "price": 130
+            },
+            {
+              "id": "ballantines",
+              "name": "Віскі Ballantine's",
+              "price": 125
+            },
+            {
+              "id": "oakheart",
+              "name": "Ром Oakheart",
+              "price": 125
+            },
+            {
+              "id": "lambs",
+              "name": "Ром Lamb's",
+              "price": 180
+            },
+            {
+              "id": "captain-morgan",
+              "name": "Ром Captain Morgan",
+              "price": 130
+            },
+            {
+              "id": "bacardi",
+              "name": "Ром Bacardi",
+              "price": 125
+            },
+            {
+              "id": "gordons",
+              "name": "Джин Gordon's",
+              "price": 150
+            },
+            {
+              "id": "finsbury",
+              "name": "Джин Finsbury",
+              "price": 160
+            },
+            {
+              "id": "baileys",
+              "name": "Лікер Baileys",
+              "price": 135,
+              "weight": "50 мл"
+            }
+          ]
+        },
+        {
+          "id": "mocktails",
+          "title": "🧃 Безалкогольні коктейлі",
+          "items": [
+            {
+              "id": "blue-lagoon",
+              "name": "Голуба лагуна",
+              "price": 100
+            },
+            {
+              "id": "classic-lemonade",
+              "name": "Лимонад класичний",
+              "price": 90
+            },
+            {
+              "id": "sweet-16",
+              "name": "Солодкі 16",
+              "price": 90
+            },
+            {
+              "id": "driver",
+              "name": "Драйвер",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "id": "beer",
+          "title": "🍺 Пиво",
+          "items": [
+            {
+              "id": "non-alcoholic",
+              "name": "Безалкогольне",
+              "price": 95
+            },
+            {
+              "id": "blanc",
+              "name": "Blanc",
+              "price": 135
+            },
+            {
+              "id": "corona",
+              "name": "Corona",
+              "price": 140
+            },
+            {
+              "id": "draft-blanc",
+              "name": "Розливне Blanc",
+              "price": 130
+            },
+            {
+              "id": "draft-lager",
+              "name": "Розливне Lager",
+              "price": 130
+            },
+            {
+              "id": "shake",
+              "name": "Shake",
+              "price": 135
+            },
+            {
+              "id": "garage",
+              "name": "Garage",
+              "price": 125
+            }
+          ]
+        },
+        {
+          "id": "drinks",
+          "title": "🥤 Напої",
+          "items": [
+            {
+              "id": "juice-1l",
+              "name": "Сік 1 л",
+              "price": 350
+            },
+            {
+              "id": "juice-02l",
+              "name": "Сік 0,2 л",
+              "price": 75
+            },
+            {
+              "id": "coca-cola-125l",
+              "name": "Coca-Cola 1,25 л",
+              "price": 280
+            },
+            {
+              "id": "coca-cola-033l",
+              "name": "Coca-Cola 0,33 л",
+              "price": 110
+            },
+            {
+              "id": "schweppes-tonic",
+              "name": "Schweppes Tonic",
+              "price": 125
+            },
+            {
+              "id": "borjomi",
+              "name": "Borjomi",
+              "price": 190
+            },
+            {
+              "id": "fanta",
+              "name": "Fanta",
+              "price": 100
+            },
+            {
+              "id": "sprite",
+              "name": "Sprite",
+              "price": 100
+            },
+            {
+              "id": "burn",
+              "name": "Енергетик Burn",
+              "price": 135
+            },
+            {
+              "id": "red-bull",
+              "name": "Red Bull",
+              "price": 155
+            },
+            {
+              "id": "green-tea",
+              "name": "Чай зелений",
+              "price": 130
+            },
+            {
+              "id": "black-tea",
+              "name": "Чай чорний",
+              "price": 130
+            },
+            {
+              "id": "fruit-tea",
+              "name": "Чай фруктовий",
+              "price": 140
+            },
+            {
+              "id": "americano",
+              "name": "Кава американо",
+              "price": 115
+            },
+            {
+              "id": "americano-milk",
+              "name": "Американо з молоком",
+              "price": 130
+            }
+          ]
         }
       ]
     },
