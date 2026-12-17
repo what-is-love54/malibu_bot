@@ -14,77 +14,92 @@
             {
               "id": "negroni",
               "name": "Negroni",
-              "price": ""
+              "description": "Джин, лікер Кампарі, вермут",
+              "price": 315
             },
             {
               "id": "aperol-spritz",
               "name": "Aperol Spritz",
-              "price": ""
+              "description": "Апероль, шампанське, содова",
+              "price": 320
             },
             {
               "id": "margarita",
               "name": "Margarita",
-              "price": ""
+              "description": "Текіла, тріпл сек, лаймовий фреш",
+              "price": 220
             },
             {
               "id": "whiskey-sour",
               "name": "Whiskey Sour",
-              "price": ""
+              "description": "Віскі, лимонний сік, цукровий сироп",
+              "price": 315
             },
             {
               "id": "pina-colada",
               "name": "Pina Colada",
-              "price": ""
+              "description": "Ром, лікер Малібу, ананасовий сік",
+              "price": 230
             },
             {
               "id": "blue-lagoon",
               "name": "Blue Lagoon",
-              "price": ""
+              "description": "Горілка, блю курасао, спрайт",
+              "price": 230
             },
             {
               "id": "sex-on-the-beach",
               "name": "Sex on the Beach",
-              "price": ""
+              "description": "Горілка, персиковий сік, апельсиновий сік, ананасовий сік",
+              "price": 250
             },
             {
               "id": "cuba-libre",
               "name": "Cuba Libre",
-              "price": ""
+              "description": "Ром, кока-кола, лаймовий сік",
+              "price": 260
             },
             {
               "id": "whiskey-cola",
               "name": "Whiskey Cola",
-              "price": ""
+              "description": "Віскі, кола, лимонний сік",
+              "price": 275
             },
             {
               "id": "rum-cola",
               "name": "Rum Cola",
-              "price": ""
+              "description": "Ром, кола",
+              "price": 260
             },
             {
               "id": "gin-tonic",
               "name": "Gin Tonic",
-              "price": ""
+              "description": "Джин, тонік, лайм",
+              "price": 255
             },
             {
               "id": "vodka-tonic",
               "name": "Vodka Tonic",
-              "price": ""
+              "description": "Горілка, тонік, лимон",
+              "price": 230
             },
             {
               "id": "tequila-sunrise",
               "name": "Tequila Sunrise",
-              "price": ""
+              "description": "Текіла, апельсиновий сік, гранатовий сік, гренадин",
+              "price": 245
             },
             {
               "id": "long-island",
               "name": "Long Island Iced Tea",
-              "price": ""
+              "description": "Ром, текіла, джин, горілка, тріпл сек, кола",
+              "price": 370
             },
             {
               "id": "pornstar-martini",
               "name": "Pornstar Martini",
-              "price": ""
+              "description": "Горілка, сироп маракуї, пюре маракуї, шампанське, ванільний сироп, лимонний сік",
+              "price": 280
             }
           ]
         },
@@ -95,52 +110,52 @@
             {
               "id": "malibu-paradise",
               "name": "Malibu Paradise",
-              "price": ""
+              "price": 320
             },
             {
               "id": "pink-fantazy",
               "name": "Pink Fantazy",
-              "price": ""
+              "price": 340
             },
             {
               "id": "blue-ocean",
               "name": "Blue Ocean",
-              "price": ""
+              "price": 290
             },
             {
               "id": "passion-kiss",
               "name": "Passion Kiss",
-              "price": ""
+              "price": 300
             },
             {
               "id": "golden-hour",
               "name": "Golden Hour",
-              "price": ""
+              "price": 350
             },
             {
               "id": "purple-dream",
               "name": "Purple Dream",
-              "price": ""
+              "price": 360
             },
             {
               "id": "red-velvet",
               "name": "Red Velvet",
-              "price": ""
+              "price": 325
             },
             {
               "id": "dubai-royal-gold",
               "name": "Dubai Royal Gold",
-              "price": ""
+              "price": 380
             },
             {
               "id": "tropical-fire",
               "name": "Tropical Fire",
-              "price": ""
+              "price": 370
             },
             {
               "id": "green-temptation",
               "name": "Green Temptation",
-              "price": ""
+              "price": 325
             }
           ]
         },
@@ -151,57 +166,82 @@
             {
               "id": "b-52",
               "name": "B-52",
-              "price": ""
+              "price": 145
             },
             {
               "id": "mexican",
               "name": "Mexican",
-              "price": ""
+              "price": 155
             },
             {
               "id": "tequila-bomb",
               "name": "Tequila Bomb",
-              "price": ""
+              "price": 160
             },
             {
               "id": "jager-bomb",
               "name": "Jager Bomb",
-              "price": ""
+              "price": 160
             },
             {
               "id": "slippery-nipple",
               "name": "Slippery Nipple",
-              "price": ""
+              "price": 150
             },
             {
               "id": "luntik",
               "name": "Лунтік",
-              "price": ""
+              "price": 160
             },
             {
               "id": "isus-khrystos",
               "name": "Ісус Христос",
-              "price": ""
+              "price": 155
             },
             {
               "id": "v-rohy",
               "name": "В роги",
-              "price": ""
+              "price": 170
             },
             {
               "id": "chef-shot",
               "name": "Шот від шефа",
-              "price": ""
+              "price": 400
             },
             {
               "id": "mavpa",
               "name": "Мавпа",
-              "price": ""
+              "price": 210
             },
             {
               "id": "sambuca",
               "name": "Самбука",
-              "price": ""
+              "price": 190
+            },
+            {
+              "id": "inferno",
+              "name": "Інферно",
+              "price": 190
+            },
+            {
+              "id": "khirosima",
+              "name": "Хіросіма",
+              "price": 170
+            },
+            {
+              "id": "do-pobachennia",
+              "name": "До побачення",
+              "price": 180
+            },
+            {
+              "id": "set-provans",
+              "name": "Сет Прованс",
+              "price": 480
+            },
+            {
+              "id": "set-mexican",
+              "name": "Сет Mexican",
+              "price": 670
             }
           ]
         }

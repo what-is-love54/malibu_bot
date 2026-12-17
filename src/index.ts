@@ -1,3 +1,4 @@
+import { autoRetry } from "@grammyjs/auto-retry";
 import { Bot } from "grammy";
 import { config } from "./config.js";
 import { botCommands, registerHandlers } from "./handlers/index.js";
@@ -8,6 +9,9 @@ import { getMenu } from "./menu/index.js";
 getMenu();
 
 const bot = new Bot(config.botToken);
+// Retry API calls on 429 (flood wait) and Telegram 5xx errors instead of failing the request.
+// Waits longer than 30s are not retried, so a handler never hangs for minutes.
+bot.api.config.use(autoRetry({ maxRetryAttempts: 3, maxDelaySeconds: 30 }));
 registerHandlers(bot);
 
 await bot.api.setMyCommands(botCommands);
